@@ -20,7 +20,7 @@ app.use(
 
 app.get("/test", (req, res) => {
   res.json({
-    msg : "test was successful!"
+    msg : "UPDATE: test was successful!"
   })
 })
 
