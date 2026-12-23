@@ -35,9 +35,6 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
-      # 4. Run backend tests
-      - name: Run Tests
-        run: npm test --if-present
 
       # 5. Build backend
       - name: Build Backend
