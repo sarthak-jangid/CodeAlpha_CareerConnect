@@ -17,6 +17,13 @@ app.use(
     credentials: true,
   }),
 );
+
+app.get("/test", (req, res) => {
+  res.json({
+    msg : "test was successful!"
+  })
+})
+
 app.use(express.json());
 app.use(cookieParser());
 app.use(express.static("uploads"));
