@@ -39,3 +39,11 @@ jobs:
       # 5. Build backend
       - name: Build Backend
         run: npm run build --if-present
+
+      - name: Deploy Backend
+        if: success()
+        env:
+            RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+        run: |
+           curl --fail --silent --show-error \
+            "$RENDER_DEPLOY_HOOK_URL"
